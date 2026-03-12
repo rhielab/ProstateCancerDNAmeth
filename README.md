@@ -49,7 +49,7 @@ Please check xxxx for the utlized datasets.
 ### **4I. Predicted Probability curve derived from the ordinal logistic regression analysis for DMR 2745.**
 ### **4J. Genome browser visualization of progression-specific DMR 2745 identified through ordinal logistic regression analysis and their overlap with common repeat regions.**
 ### **4K. Boxplots show the distribution of AUC values for hypomethylated and hypermethylated DMRs.**
-### **4L. Box and violin plots of an ERG-status-specific DMR 641. 
+### **4L. Box and violin plots of an ERG-status-specific DMR 641.**
 ### **4M. Genome browser visualization of ERG-specific DMR near the transcription start site of CD1A.**
 
 ## **Figure5. PCa-specific Partially Methylated Domains methylation levels are associated with clincopathological severity.**
