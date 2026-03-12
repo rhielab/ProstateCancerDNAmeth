@@ -27,10 +27,10 @@ Please check xxxx for the utlized datasets.
 ### **2I. Scatterplot depicting the dispersion between normal and tumor DMR DNA methylation between ID138 normal and tumor tissue regions. **
 
 ## **Figure 3. Hypermethylated sites identified through DNA methylation arrays associated with molecular subtype-specific pathways.**
-### **3A. Unsupervised clustering of top 5000 most variable hypermethylated CpG in EPIC array tumor samples relative to normal EPIC array samples (n = 126). **
-### **3B. Array hypermethylated CpG (n = 44,996) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues. Hypermethylated CpG that are within the “Uncategorized” fraction were further interrogated for their locations within repeat elements (UCSC repeat masker). **
-### **3C.Gene-set overrepresentation analysis for GO Biological Processes discovered from 44,996 hypermethylated loci between normal and tumor array data. **
-### **3D. Motif analysis at H3K27ac sites that are found at hypermethylated CpGs found across all samples (n = 3556). **
+### **3A. Unsupervised clustering of top 5000 most variable hypermethylated CpG in EPIC array tumor samples relative to normal EPIC array samples (n = 126).**
+### **3B. Array hypermethylated CpG (n = 44,996) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues. Hypermethylated CpG that are within the “Uncategorized” fraction were further interrogated for their locations within repeat elements (UCSC repeat masker).**
+### **3C.Gene-set overrepresentation analysis for GO Biological Processes discovered from 44,996 hypermethylated loci between normal and tumor array data.**
+### **3D. Motif analysis at H3K27ac sites that are found at hypermethylated CpGs found across all samples (n = 3556).**
 ### **3E. Association between cluster membership and ERG status was assessed using a chi-square test of independence. Enrichment and depletion patterns were visualized using log2(observed/expected) values across contingency table cells. **
 ### **3F. Cluster enrichment according to clinicopathological severity. **
 ### **3G. Barplot of the fraction of hypermethylated CpGs found from array within each tumor cluster. **
