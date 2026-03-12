@@ -16,30 +16,30 @@ Please check xxxx for the utlized datasets.
 ### **1C.Gleason Pattern distribution of tumor (n = 67) and normal regions (n = 4) included in Whole-Genome Bisulfite Sequencing studies.**
 
 ## **Figure 2. EPIC array data and WGBS data obtained from the same DNA reveals array bias at hypomethylated loci.**
-### **2A. The number of CpG that passed QC for each EPIC array (gray) data that are covered by WGBS (blue, coverage >= 5) from the same DNA sample (n = 12 pairs). Line graphs represent the Pearson correlation coefficient of beta values at CpG without dichotomization (dark red) and after dichotomization (light red).**
+### **2A. The number of CpG that passed QC for each EPIC array (gray) data that are covered by WGBS (blue, coverage >= 5) from the same DNA sample (n = 12 pairs).**
 ### **2B. The percentage of intermediate values (0.3 < β < 0.7) for paired DNA samples for both EPIC array and WBGS.**
 ### **2C. Q–Q plot comparing DNA methylation beta-value distributions between array and WGBS for sample ID138 Tumor.**
 ### **2D. Representative beta distributions across one DNA methylation array and WGBS sample from the same DNA for ID138 Tumor.**
 ### **2E. Boxplot of the fraction of CpGs covered for each paired sample for both array and WGBS data for all CpGs, repeat elements, and candidate cis-regulatory elements defined by ENCODE.**
 ### **2F. β-distributions of DNA methylation values from ID138 Tumor for CpGs within candidate cis-regulatory element regions (cCRE) defined by ENCODE**
-### **2G. Scatterplot between raw β values within cCRE regions as defined by ENCODE (promoter overlaps n = 5446; promoter overlaps n = 2689) . Pearson correlation coefficients are displayed (promoter r = 0.8, enhancer r = 0.83), and covered regions for each class.**
-### **2H. Violin plot of the ∆𝛽 detected at DMR discovered from paired normal and tumor EPIC Array and WGBS data from ID138. Wilcoxon ranked-sum tests were performed to compare values (**** p < 0.0001).**
+### **2G. Scatterplot between raw β values within cCRE regions**
+### **2H. Violin plot of the ∆𝛽 detected at DMR discovered from paired normal and tumor EPIC Array and WGBS data**
 ### **2I. Scatterplot depicting the dispersion between normal and tumor DMR DNA methylation between ID138 normal and tumor tissue regions.**
 
 ## **Figure 3. Hypermethylated sites identified through DNA methylation arrays associated with molecular subtype-specific pathways.**
 ### **3A. Unsupervised clustering of top 5000 most variable hypermethylated CpG in EPIC array tumor samples relative to normal EPIC array samples (n = 126).**
-### **3B. Array hypermethylated CpG (n = 44,996) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues. Hypermethylated CpG that are within the “Uncategorized” fraction were further interrogated for their locations within repeat elements (UCSC repeat masker).**
-### **3C.Gene-set overrepresentation analysis for GO Biological Processes discovered from 44,996 hypermethylated loci between normal and tumor array data.**
+### **3B. Array hypermethylated CpG (n = 44,996) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues.**
+### **3C. Gene-set overrepresentation analysis for GO Biological Processes discovered from 44,996 hypermethylated loci between normal and tumor array data.**
 ### **3D. Motif analysis at H3K27ac sites that are found at hypermethylated CpGs found across all samples (n = 3556).**
-### **3E. Association between cluster membership and ERG status was assessed using a chi-square test of independence. Enrichment and depletion patterns were visualized using log2(observed/expected) values across contingency table cells.**
+### **3E. Association between cluster membership and ERG status was assessed using a chi-square test of independence.**
 ### **3F. Cluster enrichment according to clinicopathological severity.**
 ### **3G. Barplot of the fraction of hypermethylated CpGs found from array within each tumor cluster.**
-### **3H. Upset plot of genes with hypermethylated loci found within promoter regions of each cluster (≥ 1/3 of samples contain the hypermethylated loci promoter sequences of protein coding genes).**
+### **3H. Upset plot of genes with hypermethylated loci found within promoter regions of each cluster.**
 ### **3I. Genome browser visualization of CpG methylation levels across the SFRP5 locus in representative samples from ERG-negative (Cluster 4, red) and ERG-positive (Cluster 6, green) tumors.**
 
 ## **Figure4. Hypomethylated regions identified through WGBS are associated with tumor progression and molecular subtype.**
 ### **4A. Unsupervised clustering of top 5000 most variable hypomethylated DMR (Δβ between normal and tumor ≤ -0.2) in WGBS tumor (n = 67) data relative to normal WGBS samples (n = 4).**
-### **4B. Hypomethylated CpG within DMR (820,383) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues. Hypermethylated CpG that are within the “Uncategorized” fraction were further interrogated for their locations within repeat elements (UCSC repeat masker).**
+### **4B. Hypomethylated CpG within DMR (820,383) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues.**
 ### **4C. Gene-set overrepresentation analysis for GO biological processes for genes discovered from hypomethylated DMR between normal and tumor array data.**
 ### **4D. Motif analysis of the hypomethylated DMR at enhancer sequences (n = 464).**
 ### **4E. Cluster enrichment for tumor region ERG status according to clinicopathological severity.**
@@ -56,7 +56,7 @@ Please check xxxx for the utlized datasets.
 ### **5A. Identification of PMD obtained from MMSeekR for 67 WGBS Prostate tumor regions identified 2894 PCa-specific PMD found across two-thirds of all tumor region samples.**
 ### **5B. Annotation of previously-identified hypomethylated DMR located within and outside PMD. cCRE are defined as prostate-specific regions.**
 ### **5C. Genome browser viewer of a common PCa PMD.**
-### **5D. PMD length according to the gene density calculated by dividing the number of genes per transformed Mb size of PMD. Gene rich regions were defined by IQR analysis of PMD with the upper quantile genes/Mb, and gene poor regions were defined with the lower quantile of genes/Mb.**
+### **5D. PMD length according to the gene density calculated by dividing the number of genes per transformed Mb size of PMD.**
 ### **5E. Results per-PMD for the ordinal logistic regression analysis where –log10(p) > 3 (black dashed line) and regression coefficient > 1 (red lines).**
 ### **5F. Representative analysis of two progression-specific PCa PMD and a progression-specific DMR located within the PMD (Wilcoxon rank-sum test; p < 0.5; ** p < 0.01).**
 ### **5G. Predicted Probability curve derived from the ordinal logistic regression analysis for PMD 383.**
