@@ -1,0 +1,5 @@
+variable	test	p_value	n	levels	clusters
+Race	Fisher	0.108887053339441	67	2	4
+RP_GG	Fisher	0.0315260292271838	67	5	4
+RP_GS_for_marked_extracted_region	Fisher	0.0421150999447947	67	7	4
+method	Chi-square	0.00230591472527698	67	1	4

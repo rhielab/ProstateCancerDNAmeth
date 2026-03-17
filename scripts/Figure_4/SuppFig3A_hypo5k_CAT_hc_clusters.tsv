@@ -1,0 +1,138 @@
+sample	cluster
+ID13 Tumor (WGBS)	1
+ID157 Tumor 1 (WGBS)	1
+ID158 Tumor (WGBS)	1
+ID169 Tumor (WGBS)	1
+ID182 Tumor (Array)	1
+ID186 Tumor (Array)	1
+ID192 Tumor (Array)	1
+ID22 Tumor (Array)	1
+ID25 Tumor (Array)	1
+ID26 Tumor (Array)	1
+ID26 Tumor (WGBS)	1
+ID29 Tumor (WGBS)	1
+ID31 Tumor (WGBS)	1
+ID37 Tumor (WGBS)	1
+ID38 Tumor (WGBS)	1
+ID40 Tumor (WGBS)	1
+ID41 Tumor (WGBS)	1
+ID48 Tumor (Array)	1
+ID50 Tumor (WGBS)	1
+ID60 Tumor (WGBS)	1
+ID63 Tumor (WGBS)	1
+ID67 Tumor (WGBS)	1
+ID68 Tumor (Array)	1
+ID68 Tumor (WGBS)	1
+ID75 Tumor (WGBS)	1
+ID78 Tumor (WGBS)	1
+ID13 Tumor (Array)	2
+ID161 Tumor (WGBS)	2
+ID165 Tumor (WGBS)	2
+ID173 Tumor 2 (WGBS)	2
+ID174 Tumor (WGBS)	2
+ID19 Tumor (Array)	2
+ID21 Tumor (Array)	2
+ID23 Tumor (Array)	2
+ID24 Tumor (WGBS)	2
+ID36 TUmor (WGBS)	2
+ID44 Tumor (Array)	2
+ID44 Tumor (WGBS)	2
+ID45 Tumor (WGBS)	2
+ID47 Tumor (WGBS)	2
+ID53 Tumor (Array)	2
+ID58 Tumor (WGBS)	2
+ID59 Tumor 1 (WGBS)	2
+ID61 Tumor (WGBS)	2
+ID65 Tumor (WGBS)	2
+ID70 Tumor (WGBS)	2
+ID76 Tumor (WGBS)	2
+ID77 Tumor (WGBS)	2
+ID04 Tumor (Array)	3
+ID08 Tumor (Array)	3
+ID104 Tumor 1 (Array)	3
+ID104 Tumor 2 (Array)	3
+ID106 Tumor (Array)	3
+ID122 Tumor (Array)	3
+ID123 Tumor 2 (Array)	3
+ID124 Tumor (Array)	3
+ID131 Tumor (Array)	3
+ID134 Tumor (Array)	3
+ID137 Tumor 1 (Array)	3
+ID138 Tumor (Array)	3
+ID138 Tumor (WGBS)	3
+ID14 Tumor 1 (Array)	3
+ID14 Tumor 2 (Array)	3
+ID144 Tumor (Array)	3
+ID157 Tumor 2 (Array)	3
+ID181 Tumor 2 (Array)	3
+ID191 Tumor (Array)	3
+ID27 Tumor (Array)	3
+ID30 Tumor (Array)	3
+ID35 Tumor (Array)	3
+ID64 Tumor (Array)	3
+ID74 Tumor (Array)	3
+ID02 Tumor (Array)	4
+ID03 Tumor (Array)	4
+ID05 Tumor (Array)	4
+ID07 Tumor (Array)	4
+ID09 Tumor (Array)	4
+ID11 Tumor (Array)	4
+ID12 Tumor 1 (Array)	4
+ID12 Tumor 2 (Array)	4
+ID16 Tumor (Array)	4
+ID17 Tumor (Array)	4
+ID193 Tumor (Array)	4
+ID108 Tumor 1 (Array)	5
+ID108 Tumor 2 (Array)	5
+ID114 Tumor (Array)	5
+ID121 Tumor (Array)	5
+ID129 Tumor (Array)	5
+ID132 Tumor (Array)	5
+ID136 Tumor 1 (WGBS)	5
+ID142 Tumor (Array)	5
+ID147 Tumor (Array)	5
+ID151 Tumor (Array)	5
+ID179 Tumor (Array)	5
+ID181 Tumor 1 (WGBS)	5
+ID39 Tumor (Array)	5
+ID54 Tumor (Array)	5
+ID59 Tumor 2 (Array)	5
+ID06 Tumor (Array)	6
+ID104 Tumor 1 (WGBS)	6
+ID113 Tumor (Array)	6
+ID122 Tumor (WGBS)	6
+ID123 Tumor 1 (WGBS)	6
+ID126 Tumor (WGBS)	6
+ID135 Tumor (WGBS)	6
+ID136 Tumor 2 (WGBS)	6
+ID137 Tumor 1+2 (WGBS)	6
+ID139 Tumor (WGBS)	6
+ID140 Tumor (Array)	6
+ID140 Tumor (WGBS)	6
+ID141 Tumor (WGBS)	6
+ID143 Tumor (Array)	6
+ID148 Tumor (WGBS)	6
+ID150 Tumor (Array)	6
+ID152 Tumor (WGBS)	6
+ID160 Tumor (WGBS)	6
+ID164 Tumor (WGBS)	6
+ID173 Tumor 1 (WGBS)	6
+ID176 Tumor (WGBS)	6
+ID178 Tumor (WGBS)	6
+ID180 Tumor (Array)	6
+ID184 Tumor (WGBS)	6
+ID190 Tumor (WGBS)	6
+ID20 Tumor (Array)	6
+ID28 Tumor (Array)	6
+ID28 Tumor (WGBS)	6
+ID34 Tumor (WGBS)	6
+ID35 Tumor (WGBS)	6
+ID42 Tumor (WGBS)	6
+ID43 Tumor (WGBS)	6
+ID51 Tumor (WGBS)	6
+ID52 Tumor (Array)	6
+ID66 Tumor (WGBS)	6
+ID71 Tumor (WGBS)	6
+ID72 Tumor (WGBS)	6
+ID73 Tumor (WGBS)	6
+ID74 Tumor (WGBS)	6
