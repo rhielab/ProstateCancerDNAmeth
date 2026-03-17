@@ -64,7 +64,7 @@ plot_cluster_stacked_bars(
 
 ## FIGURE 3G
 
-hyper_all <- read.delim("/Users/clairestevens/PMD_files_FFPE_Project/hypermethylated_all_array_comp.all.tsv")
+hyper_all <- read.delim("/Users/clairestevens/PMD_files_FFPE_Project/hypermethylated_all_array_comp.first10k.tsv")
 names(hyper_all) <- gsub(".", "-", names(hyper_all), fixed = TRUE)
 
 beta_mat <- apply(hyper_all, 2, as.numeric)
