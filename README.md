@@ -123,6 +123,35 @@ The ```x``` column represents the scaled beta values for each DMR per sample. Th
 ## **Figure6. Classification of PMD distinguish late-lost, early-lost, and molecular subtype-specific PMD.**
 ### **6A. Schematic for identification of early (n = 80), stepwise (n = 96) and late (n = 131) -lost PMD (* pval < 0.05).**
 ### **6B. Distribution of feature mass across centromere-telomere distance by group.**
+To calculate centromere/telomere proximity score, please refer to the script ```get_proximity_vectors.R```. To use:
+```
+#you need to provide a gr object
+my_gr
+#GRanges object with 80 ranges and 0 metadata columns:
+#       seqnames              ranges strand
+#          <Rle>           <IRanges>  <Rle>
+#   [1]     chr1     3916459-4590602      *
+#   [2]     chr1     4622099-4708525      *
+
+source("get_proximity_vectors.R")
+cyto_dt <- fread(
+        "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/cytoBand.txt.gz",
+        header = FALSE, col.names = c("chr", "start0", "end", "band", "gieStain"))
+cyto <- GRanges( 
+        seqnames = cyto_dt$chr,
+        ranges   = IRanges(start = cyto_dt$start0 + 1L, end = cyto_dt$end),
+        band     = cyto_dt$band,
+        gieStain = cyto_dt$gieStain)
+my_pw <- get_proximity_vectors(my_gr, cyto, weight = "bp")
+
+head(my_pw)
+#p      w
+#       <num>  <int>
+#1: 0.9650491 674144
+#2: 0.9616655  86427)
+```
+The first column ```p``` is the proximity score and the second column ```w``` is the length of each input region.
+
 ### **6C. Boxplot for log10(PMD length) according to PMD classification**
 ### **6D. Representative ordinal logistic regression analysis of early, late, and stepwise PMD.**
 ### **6E. Genome browser viewer of representative early, late, and stepwise PMDs.**
