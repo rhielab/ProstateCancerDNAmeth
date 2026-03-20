@@ -74,8 +74,15 @@ pval <- stats::chisq.test(tab)$p.value
 ```
 The ```tab``` object was formaated in below way:
 ```
-head(tab)
+tab
+#cluster 3+3 3+4 4+3 4+4 4+5 5+4 5+5
+#      1   0   5   3   0   1   0   1
+#      2   0   1   3   1   3   1   0
+#      3   2  13   4   1   0   0   0
+#      4   3  11   8   5   1   0   0
 ```
+The rownames of ```tab``` is cluster number. Each column represents the Gleason Patterns group and each cell represents the number of samples.
+
 ### **4F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
 ### **4G. Bar plot of the fraction of hypomethylated DMR that are within each cluster.**
 ### **4H. Ordinal logistic regression analysis of the decrease in methylation at severity-related DMR 2745.**
