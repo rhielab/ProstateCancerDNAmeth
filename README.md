@@ -68,6 +68,14 @@ ht <- pheatmap::pheatmap(
 ### **4C. Motif analysis of the hypomethylated DMR at enhancer sequences..**
 ### **4D. Unsupervised clustering of top 5000 most variable hypomethylated DMR.**
 ### **4E. Percentage of tumor tissue region Gleason Patterns according to cluster.**
+To calculate p value, we performed the chi-square test by using ```stats::chisq.test``` function as below:
+```
+pval <- stats::chisq.test(tab)$p.value
+```
+The ```tab``` object was formaated in below way:
+```
+head(tab)
+```
 ### **4F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
 ### **4G. Bar plot of the fraction of hypomethylated DMR that are within each cluster.**
 ### **4H. Ordinal logistic regression analysis of the decrease in methylation at severity-related DMR 2745.**
