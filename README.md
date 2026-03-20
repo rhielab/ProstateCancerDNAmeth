@@ -71,7 +71,7 @@ ht <- pheatmap::pheatmap(
 ### **4F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
 ### **4G. Bar plot of the fraction of hypomethylated DMR that are within each cluster.**
 ### **4H. Ordinal logistic regression analysis of the decrease in methylation at severity-related DMR 2745.**
-To perform ordinal logistic regression, we use ```glm``` function:
+To perform ordinal logistic regression, we used ```MASS::plor``` function:
 ```
 fit <- MASS::polr(y ~ x, data = dat, Hess = TRUE, method = "logistic", control = list(maxit = 200))
 ```
