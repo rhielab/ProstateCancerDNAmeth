@@ -78,7 +78,13 @@ fit <- MASS::polr(y ~ x, data = dat, Hess = TRUE, method = "logistic", control =
 The ```dat``` was formatted as below:
 ```
 head(dat)
-
+#           x   y
+#  0.05251191 4+4
+# -0.14591339 3+4
+#  0.61912947 3+4
+# -0.25739378 3+4
+#  1.36796781 4+3
+# -2.30936864 3+3
 ```
 ### **4I. Predicted Probability curve derived from the ordinal logistic regression analysis for DMR 2745..**
 ### **4J. Genome browser visualization of severity-related DMR 2745 identified through ordinal logistic regression analysis and their overlap with common repeat regions.**
