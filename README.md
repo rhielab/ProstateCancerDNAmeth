@@ -71,7 +71,7 @@ ht <- pheatmap::pheatmap(
 ### **4F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
 ### **4G. Bar plot of the fraction of hypomethylated DMR that are within each cluster.**
 ### **4H. Ordinal logistic regression analysis of the decrease in methylation at severity-related DMR 2745.**
-To perform ordinal logistic regression, we used ```MASS::plor``` function:
+To perform ordinal logistic regression for each DMR, we used ```MASS::plor``` function:
 ```
 fit <- MASS::polr(y ~ x, data = dat, Hess = TRUE, method = "logistic", control = list(maxit = 200))
 ```
@@ -86,6 +86,7 @@ head(dat)
 #  1.36796781 4+3
 # -2.30936864 3+3
 ```
+The ```x``` column represents the scaled beta values for each DMR per sample. The ```y``` column represents the Gleason Patterns of samples.
 ### **4I. Predicted Probability curve derived from the ordinal logistic regression analysis for DMR 2745..**
 ### **4J. Genome browser visualization of severity-related DMR 2745 identified through ordinal logistic regression analysis and their overlap with common repeat regions.**
 ### **4K. Boxplots show the distribution of AUC values for hypomethylated and hypermethylated DMRs.**
