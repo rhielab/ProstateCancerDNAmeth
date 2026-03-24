@@ -118,7 +118,9 @@ The ```x``` column represents the scaled beta values for each DMR per sample. Th
 ### **5G. Predicted Probability curve derived from the ordinal logistic regression analysis for PMD 383.**
 ### **5H. Genome browser visualization methylation values of tumor samples at the genomic locations for progression-specific PMD.**
 ### **5I. Genomic bins (1 Mb) classified according to the number of PMDs within a given region.**
+Please check the script ```Figure_5IJ.R```.
 ### **5J. Histogram of the distribution of PMDs across 1,000 chromosome-constrained permutations**
+Please check the script ```Figure_5IJ.R```.
 
 ## **Figure6. Classification of PMD distinguish late-lost, early-lost, and molecular subtype-specific PMD.**
 ### **6A. Schematic for identification of early (n = 80), stepwise (n = 96) and late (n = 131) -lost PMD (* pval < 0.05).**
