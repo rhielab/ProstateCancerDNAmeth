@@ -106,13 +106,13 @@ fwrite(data.table(
 fwrite(data.table(null = null_vals),
 	file.path(OUT_DIR, "permutation_null_1Mb.tsv"), sep = "\t")
 
-# Figure 5H — bin count distribution
+# Figure 5I — bin count distribution
 dist_dt <- data.table(
 	cat = factor(fifelse(obs_counts == 0L, "0", fifelse(obs_counts == 1L, "1", "2+")),
 		levels = c("0", "1", "2+"))
 )[, .(N = .N), by = cat][, prop := N / sum(N)]
 
-p_5H <- ggplot(dist_dt, aes(x = cat, y = prop, fill = cat)) +
+p_5I <- ggplot(dist_dt, aes(x = cat, y = prop, fill = cat)) +
 	geom_col(color = "black", width = 0.6) +
 	scale_fill_manual(values = c("0" = "#D0D6DC", "1" = "#4C78A8", "2+" = "#F58518")) +
 	scale_y_continuous(labels = percent_format(accuracy = 1),
@@ -121,8 +121,8 @@ p_5H <- ggplot(dist_dt, aes(x = cat, y = prop, fill = cat)) +
 	theme_classic(base_size = 14) +
 	theme(legend.position = "none")
 
-# Figure 5I — permutation null
-p_5I <- ggplot(data.frame(null = null_vals), aes(x = null)) +
+# Figure 5J — permutation null
+p_5J <- ggplot(data.frame(null = null_vals), aes(x = null)) +
 	geom_histogram(binwidth = 0.01, fill = "grey80", color = "grey40") +
 	geom_vline(xintercept = obs_stat, color = "#4C78A8", linewidth = 1.2) +
 	geom_vline(xintercept = poisson_cond, color = "#D55E00", linetype = "dashed", linewidth = 1) +
@@ -138,9 +138,9 @@ p_5I <- ggplot(data.frame(null = null_vals), aes(x = null)) +
 	) +
 	theme_minimal(base_size = 13)
 
-ggsave(file.path(OUT_DIR, "figure_5H_bin_distribution.pdf"), p_5H, width = 5, height = 4)
-ggsave(file.path(OUT_DIR, "figure_5H_bin_distribution.png"), p_5H, width = 5, height = 4, dpi = 300)
-ggsave(file.path(OUT_DIR, "figure_5I_permutation_null.pdf"), p_5I, width = 5.5, height = 4.5)
-ggsave(file.path(OUT_DIR, "figure_5I_permutation_null.png"), p_5I, width = 5.5, height = 4.5, dpi = 300)
+ggsave(file.path(OUT_DIR, "figure_5I_bin_distribution.pdf"), p_5H, width = 5, height = 4)
+ggsave(file.path(OUT_DIR, "figure_5I_bin_distribution.png"), p_5H, width = 5, height = 4, dpi = 300)
+ggsave(file.path(OUT_DIR, "figure_5J_permutation_null.pdf"), p_5I, width = 5.5, height = 4.5)
+ggsave(file.path(OUT_DIR, "figure_5J_permutation_null.png"), p_5I, width = 5.5, height = 4.5, dpi = 300)
 
 cat("Done.\n")
