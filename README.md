@@ -57,17 +57,6 @@ ht <- pheatmap::pheatmap(
 ```
 
 ### **3E. Percentage of tumor tissue region Gleason Patterns according to cluster.**
-### **3F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
-### **3G. Barplot of the fraction of hypermethylated CpGs found from array within each tumor cluster.**
-### **3H. Upset plot of genes with hypermethylated loci found within promoter regions of each cluster.**
-### **3I. Genome browser visualization of CpG methylation levels across the SFRP5 locus in representative samples from ERG-negative (Cluster 4, red) and ERG-positive (Cluster 6, green) tumors.**
-
-## **Figure4. Hypomethylated regions identified through WGBS are associated with tumor progression and molecular subtype.**
-### **4A. Hypomethylated CpG within DMR (820,383) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues.**
-### **4B. Gene-set overrepresentation analysis for GO biological processes for genes discovered from hypomethylated DMR between normal and tumor array data.**
-### **4C. Motif analysis of the hypomethylated DMR at enhancer sequences..**
-### **4D. Unsupervised clustering of top 5000 most variable hypomethylated DMR.**
-### **4E. Percentage of tumor tissue region Gleason Patterns according to cluster.**
 To calculate p value, we performed the chi-square test by using ```stats::chisq.test``` function as below:
 ```
 pval <- stats::chisq.test(tab)$p.value
@@ -82,8 +71,22 @@ tab
 #      4   3  11   8   5   1   0   0
 ```
 The rownames of ```tab``` is cluster number. Each column represents the Gleason Patterns group and each cell represents the number of samples.
+### **3F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
+The p value calculation method is same as 3E.
+### **3G. Barplot of the fraction of hypermethylated CpGs found from array within each tumor cluster.**
+### **3H. Upset plot of genes with hypermethylated loci found within promoter regions of each cluster.**
+### **3I. Genome browser visualization of CpG methylation levels across the SFRP5 locus in representative samples from ERG-negative (Cluster 4, red) and ERG-positive (Cluster 6, green) tumors.**
 
+## **Figure4. Hypomethylated regions identified through WGBS are associated with tumor progression and molecular subtype.**
+### **4A. Hypomethylated CpG within DMR (820,383) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues.**
+### **4B. Gene-set overrepresentation analysis for GO biological processes for genes discovered from hypomethylated DMR between normal and tumor array data.**
+### **4C. Motif analysis of the hypomethylated DMR at enhancer sequences..**
+### **4D. Unsupervised clustering of top 5000 most variable hypomethylated DMR.**
+The clustering and heatmap plotting methods are same as 3D.
+### **4E. Percentage of tumor tissue region Gleason Patterns according to cluster.**
+The p value calculation method is same as 3E.
 ### **4F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
+The p value calculation method is same as 3E.
 ### **4G. Bar plot of the fraction of hypomethylated DMR that are within each cluster.**
 ### **4H. Ordinal logistic regression analysis of the decrease in methylation at severity-related DMR 2745.**
 To perform ordinal logistic regression for each DMR, we used ```MASS::plor``` function:
@@ -115,6 +118,7 @@ The ```x``` column represents the scaled beta values for each DMR per sample. Th
 ### **5D. PMD length according to the gene density calculated by dividing the number of genes per transformed Mb size of PMD.**
 ### **5E. Results per-PMD for the ordinal logistic regression analysis where –log10(p) > 3 (black dashed line) and regression coefficient > 1 (red lines).**
 ### **5F. Representative analysis of two progression-specific PCa PMD and a progression-specific DMR located within the PMD (Wilcoxon rank-sum test; p < 0.5; ** p < 0.01).**
+For the ordinal regression analysis, please refer to 4H.
 ### **5G. Predicted Probability curve derived from the ordinal logistic regression analysis for PMD 383.**
 ### **5H. Genome browser visualization methylation values of tumor samples at the genomic locations for progression-specific PMD.**
 ### **5I. Genomic bins (1 Mb) classified according to the number of PMDs within a given region.**
