@@ -1,4 +1,4 @@
-## Whole Genome DNA methylation array and sequencing data from Macrodissected Prostate Cancer tissue regions reveals DNA methylation signatures
+## Deep whole-genome DNA methylation profiling of macrodissected prostate tumors from African and European American men reveals disease grade- and subtype-specific epigenomic signatures
 
 ## Authors
 Stevens, Claire; Gonzalez-Smith, Leonardo; Stensrud, Colton; Wu, Zexun; Ranjith, Divya; Mack, Jenaye; Buxbaum, Sarah; Falzarano, Sara M; Rhie, Suhn K
