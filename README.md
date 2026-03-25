@@ -15,7 +15,7 @@ All of data generated in this study have been submitted to the NCBI GEO under ac
 ### **3A. Array hypermethylated CpG (n = 44,996) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues..**
 ### **3B. Gene-set overrepresentation analysis for GO Biological Processes discovered from 44,996 hypermethylated loci between normal and tumor array data.**
 ### **3C. Motif analysis at H3K27ac sites that are found at hypermethylated CpGs found across all samples (n = 3556)..**
-The motif analysis was performed using ```findMotifsGenome.pl``` function from (Homer)[http://homer.ucsd.edu/homer/ngs/peakMotifs.html]. 
+The motif analysis was performed using ```findMotifsGenome.pl``` function from [Homer](http://homer.ucsd.edu/homer/ngs/peakMotifs.html). 
 ### **3D. Unsupervised hierarchical clustering of top 5000 most variable hypermethylated CpG in EPIC array tumor samples relative to normal EPIC array samples (n = 126)..**
 To perform the clustering, we followed the following steps, starting from a beta matrix ```dat```, with columns as samples and rows as CpG:
 ```
