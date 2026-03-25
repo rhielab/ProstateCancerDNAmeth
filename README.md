@@ -12,9 +12,9 @@ All of data generated in this study have been submitted to the NCBI GEO under ac
 ## Figures
 
 ## **Figure 3. Hypermethylated sites identified through DNA methylation arrays associated with molecular subtype-specific pathways.**
-### **3C. Motif analysis at H3K27ac sites that are found at hypermethylated CpGs found across all samples (n = 3556)..**
+### **3C. Motif analysis at H3K27ac sites that are found at hypermethylated CpGs found across all samples (n = 3556).**
 The motif analysis was performed using ```findMotifsGenome.pl``` function from [Homer](http://homer.ucsd.edu/homer/ngs/peakMotifs.html). 
-### **3D. Unsupervised hierarchical clustering of top 5000 most variable hypermethylated CpG in EPIC array tumor samples relative to normal EPIC array samples (n = 126)..**
+### **3D. Unsupervised hierarchical clustering of top 5000 most variable hypermethylated CpG in EPIC array tumor samples relative to normal EPIC array samples (n = 126).**
 To perform the clustering, we followed the following steps, starting from a beta matrix ```dat```, with columns as samples and rows as CpG:
 ```
 dT <- dist(t(dat))
@@ -60,7 +60,7 @@ The rownames of ```tab``` is cluster number. Each column represents the Gleason 
 The p value calculation method is same as 3E.
 
 ## **Figure4. Hypomethylated regions identified through WGBS are associated with tumor progression and molecular subtype.**
-### **4C. Motif analysis of the hypomethylated DMR at enhancer sequences..**
+### **4C. Motif analysis of the hypomethylated DMR at enhancer sequences.**
 The motif analysis was performed using ```findMotifsGenome.pl``` function from [Homer](http://homer.ucsd.edu/homer/ngs/peakMotifs.html). 
 ### **4D. Unsupervised clustering of top 5000 most variable hypomethylated DMR.**
 The clustering and heatmap plotting methods are same as 3D.
