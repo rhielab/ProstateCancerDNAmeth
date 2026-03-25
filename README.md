@@ -4,7 +4,7 @@
 Stevens, Claire; Gonzalez-Smith, Leonardo; Stensrud, Colton; Wu, Zexun; Ranjith, Divya; Mack, Jenaye; Buxbaum, Sarah; Falzarano, Sara M; Rhie, Suhn K
 
 ## Citation
-Whole Genome DNA methylation array and sequencing data from Macrodissected Prostate Cancer tissue regions reveals DNA methylation signatures. _Manuscript In Submission_
+Deep whole-genome DNA methylation profiling of macrodissected prostate tumors from African and European American men reveals disease grade- and subtype-specific epigenomic signatures. _Manuscript In Submission_
 
 ## Datasets
 All of data generated in this study have been submitted to the NCBI GEO under accession number GSE324747, GSE324748, and GSE324749.
@@ -60,9 +60,9 @@ The rownames of ```tab``` is cluster number. Each column represents the Gleason 
 The p value calculation method is same as 3E.
 
 ## **Figure4**
-### **4C. Motif analysis of the hypomethylated DMR at enhancer sequences.**
+### **4C. Motif analysis of the hypomethylated regions at enhancer sequences.**
 The motif analysis was performed using ```findMotifsGenome.pl``` function from [Homer](http://homer.ucsd.edu/homer/ngs/peakMotifs.html). 
-### **4D. Unsupervised clustering of top 5000 most variable hypomethylated DMR.**
+### **4D. Unsupervised clustering of top 5000 most variable hypomethylated regions.**
 The clustering and heatmap plotting methods are same as 3D.
 ### **4E. Percentage of tumor tissue region Gleason Patterns according to cluster.**
 The p value calculation method is same as 3E.
