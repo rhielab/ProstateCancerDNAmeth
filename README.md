@@ -12,8 +12,6 @@ All of data generated in this study have been submitted to the NCBI GEO under ac
 ## Figures
 
 ## **Figure 3. Hypermethylated sites identified through DNA methylation arrays associated with molecular subtype-specific pathways.**
-### **3A. Array hypermethylated CpG (n = 44,996) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues..**
-### **3B. Gene-set overrepresentation analysis for GO Biological Processes discovered from 44,996 hypermethylated loci between normal and tumor array data.**
 ### **3C. Motif analysis at H3K27ac sites that are found at hypermethylated CpGs found across all samples (n = 3556)..**
 The motif analysis was performed using ```findMotifsGenome.pl``` function from [Homer](http://homer.ucsd.edu/homer/ngs/peakMotifs.html). 
 ### **3D. Unsupervised hierarchical clustering of top 5000 most variable hypermethylated CpG in EPIC array tumor samples relative to normal EPIC array samples (n = 126)..**
@@ -60,21 +58,16 @@ tab
 The rownames of ```tab``` is cluster number. Each column represents the Gleason Patterns group and each cell represents the number of samples.
 ### **3F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
 The p value calculation method is same as 3E.
-### **3G. Barplot of the fraction of hypermethylated CpGs found from array within each tumor cluster.**
-### **3H. Upset plot of genes with hypermethylated loci found within promoter regions of each cluster.**
-### **3I. Genome browser visualization of CpG methylation levels across the SFRP5 locus in representative samples from ERG-negative (Cluster 4, red) and ERG-positive (Cluster 6, green) tumors.**
 
 ## **Figure4. Hypomethylated regions identified through WGBS are associated with tumor progression and molecular subtype.**
-### **4A. Hypomethylated CpG within DMR (820,383) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues.**
-### **4B. Gene-set overrepresentation analysis for GO biological processes for genes discovered from hypomethylated DMR between normal and tumor array data.**
 ### **4C. Motif analysis of the hypomethylated DMR at enhancer sequences..**
+The motif analysis was performed using ```findMotifsGenome.pl``` function from [Homer](http://homer.ucsd.edu/homer/ngs/peakMotifs.html). 
 ### **4D. Unsupervised clustering of top 5000 most variable hypomethylated DMR.**
 The clustering and heatmap plotting methods are same as 3D.
 ### **4E. Percentage of tumor tissue region Gleason Patterns according to cluster.**
 The p value calculation method is same as 3E.
 ### **4F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
 The p value calculation method is same as 3E.
-### **4G. Bar plot of the fraction of hypomethylated DMR that are within each cluster.**
 ### **4H. Ordinal logistic regression analysis of the decrease in methylation at severity-related DMR 2745.**
 To perform ordinal logistic regression for each DMR, we used ```MASS::plor``` function:
 ```
@@ -92,29 +85,16 @@ head(dat)
 # -2.30936864 3+3
 ```
 The ```x``` column represents the scaled beta values for each DMR per sample. The ```y``` column represents the Gleason Patterns of samples.
-### **4I. Predicted Probability curve derived from the ordinal logistic regression analysis for DMR 2745..**
-### **4J. Genome browser visualization of severity-related DMR 2745 identified through ordinal logistic regression analysis and their overlap with common repeat regions.**
-### **4K. Boxplots show the distribution of AUC values for hypomethylated and hypermethylated DMRs.**
-### **4L. Box and violin plots of an ERG-status-specific DMR 641.**
-### **4M. Genome browser visualization of ERG-specific DMR near the transcription start site of CD1A.**
 
 ## **Figure5. PCa-specific Partially Methylated Domains methylation levels are associated with clincopathological severity.**
-### **5A. Identification of PMD obtained from MMSeekR for 67 WGBS Prostate tumor regions identified 2894 PCa-specific PMD found across two-thirds of all tumor region samples.**
-### **5B. Annotation of previously-identified hypomethylated DMR located within and outside PMD.**
-### **5C. Genome browser viewer of a common PCa PMD.**
-### **5D. PMD length according to the gene density calculated by dividing the number of genes per transformed Mb size of PMD.**
-### **5E. Results per-PMD for the ordinal logistic regression analysis where –log10(p) > 3 (black dashed line) and regression coefficient > 1 (red lines).**
 ### **5F. Representative analysis of two progression-specific PCa PMD and a progression-specific DMR located within the PMD (Wilcoxon rank-sum test; p < 0.5; ** p < 0.01).**
 For the ordinal regression analysis, please refer to 4H.
-### **5G. Predicted Probability curve derived from the ordinal logistic regression analysis for PMD 383.**
-### **5H. Genome browser visualization methylation values of tumor samples at the genomic locations for progression-specific PMD.**
 ### **5I. Genomic bins (1 Mb) classified according to the number of PMDs within a given region.**
 Please check the script ```Figure_5IJ.R```.
 ### **5J. Histogram of the distribution of PMDs across 1,000 chromosome-constrained permutations**
 Please check the script ```Figure_5IJ.R```.
 
 ## **Figure6. Classification of PMD distinguish late-lost, early-lost, and molecular subtype-specific PMD.**
-### **6A. Schematic for identification of early (n = 80), stepwise (n = 96) and late (n = 131) -lost PMD (* pval < 0.05).**
 ### **6B. Distribution of feature mass across centromere-telomere distance by group.**
 To calculate centromere/telomere proximity score, please refer to the script ```get_proximity_vectors.R```. To use:
 ```
@@ -144,10 +124,3 @@ head(my_pw)
 #2: 0.9616655  86427)
 ```
 The first column ```p``` is the proximity score and the second column ```w``` is the length of each input region.
-
-### **6C. Boxplot for log10(PMD length) according to PMD classification**
-### **6D. Representative ordinal logistic regression analysis of early, late, and stepwise PMD.**
-### **6E. Genome browser viewer of representative early, late, and stepwise PMDs.**
-### **6F. Representative genome browser visualization of ERG-specific PMD.**
-### **6G. Ordinal logistic regression analysis of methylation increases relative to ERG status at ERG-specific PMD 277.**
-### **6H. Ordinal logistic regression analysis of methylation values at ERG-specific PMD 277 according to progression.**
