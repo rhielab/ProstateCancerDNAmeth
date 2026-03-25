@@ -10,25 +10,12 @@ Whole Genome DNA methylation array and sequencing data from Macrodissected Prost
 All of data generated in this study have been submitted to the NCBI GEO under accession number GSE324747, GSE324748, and GSE324749.
 
 ## Figures
-## **Figure 1. Study Overview**
-### **1A.Study Workflow.**
-### **1B.Distribution of patient tumor global Gleason Score for unique patients.**
-### **1C.Gleason Pattern distribution of tumor (n = 70) and normal regions (n = 18) included in DNA methylation EPIC arrays studies.**
-### **1D.Gleason Pattern distribution of tumor (n = 67) and normal regions (n = 4) included in Whole-Genome Bisulfite Sequencing studies.**
-
-## **Figure 2. EPIC array data and WGBS data obtained from the same DNA reveals array bias at hypomethylated loci.**
-### **2A. The number of CpG that passed QC for each EPIC array (gray) data that are covered by WGBS (blue, coverage >= 5) from the same DNA sample (n = 12 pairs).**
-### **2B. The percentage of intermediate values (0.3 < β < 0.7) for paired DNA samples for both EPIC array and WBGS.**
-### **2C. Q–Q plot comparing DNA methylation beta-value distributions between array and WGBS for sample ID138 Tumor.**
-### **2D. Boxplot of the fraction of CpGs covered for each paired sample for both array and WGBS data for all CpGs.**
-### **2E. Representative β-distributions across one DNA methylation array and WGBS sample from the same DNA for ID138 Tumor.**
-### **2F. Violin plot of the ∆β detected at DMR discovered from paired normal and tumor EPIC Array and WGBS data from ID138.**
-### **2G. Scatterplot depicting the dispersion between normal and tumor DMR DNA methylation between ID138 normal and tumor tissue regions**
 
 ## **Figure 3. Hypermethylated sites identified through DNA methylation arrays associated with molecular subtype-specific pathways.**
 ### **3A. Array hypermethylated CpG (n = 44,996) overlapped with cis-regulatory elements defined by ChIP-seq data obtained from prostate cancer cell lines and tissues..**
 ### **3B. Gene-set overrepresentation analysis for GO Biological Processes discovered from 44,996 hypermethylated loci between normal and tumor array data.**
 ### **3C. Motif analysis at H3K27ac sites that are found at hypermethylated CpGs found across all samples (n = 3556)..**
+The motif analysis was performed using ```findMotifsGenome.pl``` function from Homer[http://homer.ucsd.edu/homer/ngs/peakMotifs.html]. 
 ### **3D. Unsupervised hierarchical clustering of top 5000 most variable hypermethylated CpG in EPIC array tumor samples relative to normal EPIC array samples (n = 126)..**
 To perform the clustering, we followed the following steps, starting from a beta matrix ```dat```, with columns as samples and rows as CpG:
 ```
