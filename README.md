@@ -7,7 +7,7 @@ Stevens, Claire; Gonzalez-Smith, Leonardo; Stensrud, Colton; Wu, Zexun; Ranjith,
 Whole Genome DNA methylation array and sequencing data from Macrodissected Prostate Cancer tissue regions reveals DNA methylation signatures. _Manuscript In Submission_
 
 ## Datasets
-Please check xxxx for the utlized datasets.
+All of data generated in this study have been submitted to the NCBI GEO under accession number GSE324747, GSE324748, and GSE324749.
 
 ## Figures
 ## **Figure 1. Study Overview**
