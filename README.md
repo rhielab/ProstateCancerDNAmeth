@@ -11,7 +11,7 @@ All of data generated in this study have been submitted to the NCBI GEO under ac
 
 ## Figures
 
-## **Figure 3. Hypermethylated sites identified through DNA methylation arrays associated with molecular subtype-specific pathways.**
+## **Figure 3**
 ### **3C. Motif analysis at H3K27ac sites that are found at hypermethylated CpGs found across all samples (n = 3556).**
 The motif analysis was performed using ```findMotifsGenome.pl``` function from [Homer](http://homer.ucsd.edu/homer/ngs/peakMotifs.html). 
 ### **3D. Unsupervised hierarchical clustering of top 5000 most variable hypermethylated CpG in EPIC array tumor samples relative to normal EPIC array samples (n = 126).**
@@ -59,7 +59,7 @@ The rownames of ```tab``` is cluster number. Each column represents the Gleason 
 ### **3F. Percentage of ERG statuses of tumor tissue regions according to cluster.**
 The p value calculation method is same as 3E.
 
-## **Figure4. Hypomethylated regions identified through WGBS are associated with tumor progression and molecular subtype.**
+## **Figure4**
 ### **4C. Motif analysis of the hypomethylated DMR at enhancer sequences.**
 The motif analysis was performed using ```findMotifsGenome.pl``` function from [Homer](http://homer.ucsd.edu/homer/ngs/peakMotifs.html). 
 ### **4D. Unsupervised clustering of top 5000 most variable hypomethylated DMR.**
@@ -86,8 +86,8 @@ head(dat)
 ```
 The ```x``` column represents the scaled beta values for each DMR per sample. The ```y``` column represents the Gleason Patterns of samples.
 
-## **Figure5. PCa-specific Partially Methylated Domains methylation levels are associated with clincopathological severity.**
-### **5F. Representative analysis of two progression-specific PCa PMD and a progression-specific DMR located within the PMD (Wilcoxon rank-sum test; p < 0.5; ** p < 0.01).**
+## **Figure5**
+### **5F. Representative analysis of two grade-related PCa PMD and a grade-related DMR located within the PMD (Wilcoxon rank-sum test; p < 0.5; ** p < 0.01).**
 For the ordinal regression analysis, please refer to 4H.
 ### **5I. Genomic bins (1 Mb) classified according to the number of PMDs within a given region.**
 Please check the script ```Figure_5IJ.R```.
