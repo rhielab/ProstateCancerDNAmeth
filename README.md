@@ -5,7 +5,7 @@ Claire A Stevens, Leonardo Gonzalez-Smith, Colton Stensrud, Zexun Wu, Divya Ranj
 
 
 ## Citation
-Deep whole-genome DNA methylation profiling of macrodissected prostate tumors from African and European American men reveals disease grade- and subtype-specific epigenomic signatures. 
+Deep whole-genome DNA methylation profiling of macrodissected prostate tumors from African and European American men reveals disease grade- and subtype-specific epigenomic signatures. Under revision
 
 ## Datasets
 All of data generated in this study have been submitted to the NCBI GEO under accession number GSE324747, GSE324748, and GSE324749.
